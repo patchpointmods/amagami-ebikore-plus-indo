@@ -65,6 +65,7 @@ Screenshot:
 
 Catatan terjemahan:
 
+- ▸ Total yang diterjemahkan 118.303 baris dialog, dari 104.927 baris scenario dan 13.376 baris percakapan (kaiwa).
 - ▸ Dialog diterjemahkan santai dan natural, ngikutin karakter masing-masing.
 - ▸ Anak sekolahnya ngomong pakai bahasa sehari-hari, guru dan orang dewasa lebih sopan.
 - ▸ Menu dan UI pakai bahasa yang rapi dan jelas.
