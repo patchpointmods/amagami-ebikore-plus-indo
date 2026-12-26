@@ -1,8 +1,9 @@
 <p align="center"><img src="https://patchpoint.pages.dev/assets/logo.svg" width="120" alt="Patchpoint"></p>
 
-<h1 align="center">Amagami Ebikore+ — Bahasa Indonesia</h1>
+<h1 align="center">Amagami Ebikore+ Bahasa Indonesia PSP — Download Mod PPSSPP</h1>
 
-<p align="center">Visual novel romansa Amagami Ebikore+ sekarang bisa dimainkan dalam Bahasa Indonesia, dialog semua rute sampai menu dan UI-nya, buat PSP dan PPSSPP.</p>
+<p align="center">Visual novel romansa Amagami Ebikore+ sekarang bisa dimainkan dalam Bahasa Indonesia, dialog semua rute sampai menu dan UI-nya, buat PSP dan PPSSPP.
+Ini mod Amagami Ebikore+ Bahasa Indonesia pertama — satu-satunya yang digarap di Indonesia. Patch Bahasa Indonesia all in one, 118.303 baris dialog, include semua 6 rute.</p>
 
 <p align="center"><b>All in one, cukup sekali patch, include semua 6 rute.</b></p>
 
@@ -22,7 +23,7 @@
   <a href="https://www.facebook.com/share/1CXNeR8CGp/">Fanpage</a>
 </p>
 
-<p align="center"><img src="https://patchpoint.pages.dev/assets/amagami-cover.jpg" width="100%" alt="Amagami Ebikore+ — Bahasa Indonesia (PSP)"></p>
+<p align="center"><img src="https://patchpoint.pages.dev/assets/amagami-cover.jpg" width="100%" alt="Cover mod Amagami Ebikore+ Bahasa Indonesia PSP PPSSPP — Patchpoint"></p>
 
 Screenshot:
 
@@ -55,7 +56,7 @@ Screenshot:
 > - 💾 Backup save data dulu sebelum pasang (jika ada).
 > - 🎮 Copy game sendiri, isinya patch saja.
 
-## Yang sudah Bahasa Indonesia
+## Isinya — terjemahan Indonesia Amagami Ebikore+
 
 - Dialog scenario semua rute dan common.
 - Dialog percakapan kaiwa.
