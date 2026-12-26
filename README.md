@@ -4,6 +4,8 @@
 
 <p align="center">Visual novel romansa Amagami Ebikore+ sekarang bisa dimainkan dalam Bahasa Indonesia, dialog semua rute sampai menu dan UI-nya, buat PSP dan PPSSPP.</p>
 
+<p align="center"><b>All in one, cukup sekali patch, include semua 6 rute.</b></p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/release-v1.0-7C1D2E" alt="Release v1.0">
   <img src="https://img.shields.io/badge/platform-PSP %7C PPSSPP-0E7C7B" alt="Platform PSP dan PPSSPP">
