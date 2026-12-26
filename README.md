@@ -25,13 +25,13 @@
 Screenshot:
 
 <p align="center">
-<img src="https://patchpoint.pages.dev/assets/amagami-shot-1.webp" width="49%" alt="Menu utama — Mulai Baru, Lanjut, Album, Pengaturan Bahasa Indonesia">
-<img src="https://patchpoint.pages.dev/assets/amagami-shot-2.webp" width="49%" alt="Peta sekolah — label tempat dan waktu Bahasa Indonesia">
+<img src="https://patchpoint.pages.dev/assets/amagami-shot-1.webp" width="49%" alt="Dialog Ayatsuji — Bahasa Indonesia">
+<img src="https://patchpoint.pages.dev/assets/amagami-shot-2.webp" width="49%" alt="Menu utama — Mulai Baru, Lanjut, Album, Pengaturan Bahasa Indonesia">
 </p>
 
 <p align="center">
 <img src="https://patchpoint.pages.dev/assets/amagami-shot-3.webp" width="49%" alt="Menu kaiwa — kategori percakapan Bahasa Indonesia">
-<img src="https://patchpoint.pages.dev/assets/amagami-shot-4.webp" width="49%" alt="Layar bantuan — Pesan Tampil Bahasa Indonesia">
+<img src="https://patchpoint.pages.dev/assets/amagami-shot-4.webp" width="49%" alt="Status hubungan — level kedekatan Bahasa Indonesia">
 </p>
 
 > [!IMPORTANT]
