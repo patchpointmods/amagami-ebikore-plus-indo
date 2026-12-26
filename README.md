@@ -25,13 +25,23 @@
 Screenshot:
 
 <p align="center">
-<img src="https://patchpoint.pages.dev/assets/amagami-shot-1.webp" width="49%" alt="Dialog Ayatsuji — Bahasa Indonesia">
-<img src="https://patchpoint.pages.dev/assets/amagami-shot-2.webp" width="49%" alt="Menu utama — Mulai Baru, Lanjut, Album, Pengaturan Bahasa Indonesia">
+<img src="https://patchpoint.pages.dev/assets/amagami-shot-1.webp?v=20261226b" width="49%" alt="Dialog Ayatsuji — Bahasa Indonesia">
+<img src="https://patchpoint.pages.dev/assets/amagami-shot-2.webp?v=20261226b" width="49%" alt="Dialog Morishima — Bahasa Indonesia">
 </p>
 
 <p align="center">
-<img src="https://patchpoint.pages.dev/assets/amagami-shot-3.webp" width="49%" alt="Menu kaiwa — kategori percakapan Bahasa Indonesia">
-<img src="https://patchpoint.pages.dev/assets/amagami-shot-4.webp" width="49%" alt="Status hubungan — level kedekatan Bahasa Indonesia">
+<img src="https://patchpoint.pages.dev/assets/amagami-shot-3.webp?v=20261226b" width="49%" alt="Menu utama — Mulai Baru, Lanjut, Album, Pengaturan Bahasa Indonesia">
+<img src="https://patchpoint.pages.dev/assets/amagami-shot-4.webp?v=20261226b" width="49%" alt="Menu kaiwa — kategori percakapan Bahasa Indonesia">
+</p>
+
+<p align="center">
+<img src="https://patchpoint.pages.dev/assets/amagami-shot-5.webp?v=20261226b" width="49%" alt="Status hubungan — level kedekatan Bahasa Indonesia">
+<img src="https://patchpoint.pages.dev/assets/amagami-shot-6.webp?v=20261226b" width="49%" alt="Peta sekolah — label tempat dan waktu Bahasa Indonesia">
+</p>
+
+<p align="center">
+<img src="https://patchpoint.pages.dev/assets/amagami-shot-7.webp?v=20261226b" width="49%" alt="Peta sekolah Rihoko — label tempat dan waktu Bahasa Indonesia">
+<img src="https://patchpoint.pages.dev/assets/amagami-shot-8.webp?v=20261226b" width="49%" alt="Layar bantuan — Pesan Tampil Bahasa Indonesia">
 </p>
 
 > [!IMPORTANT]
@@ -55,11 +65,12 @@ Screenshot:
 
 Catatan terjemahan:
 
-- Gaya ngomong tiap character dibedain sesuai sifatnya.
-- Karakter santai ngobrolnya santai, yang formal tetap formal.
-- Honorific kayak -san, -chan, dan senpai tetap dipakai.
-- Istilah gaming yang sudah umum tetap Inggris.
-- Nama orang dan nama tempat proper tetap asli.
+- ▸ Dialog diterjemahkan santai dan natural, ngikutin karakter masing-masing.
+- ▸ Anak sekolahnya ngomong pakai bahasa sehari-hari, guru dan orang dewasa lebih sopan.
+- ▸ Menu dan UI pakai bahasa yang rapi dan jelas.
+- ▸ Nama karakter ditulis huruf Latin.
+- ▸ Istilah yang memang umum dipakai tetap dipertahankan.
+- ▸ Dialog percakapan kaiwa dibuat ringkas biar muat di kotaknya, isinya tetap sama.
 
 ## Yang masih bahasa asli
 
