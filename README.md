@@ -52,7 +52,7 @@ Screenshot:
 > - 📌 **Wajib pakai Amagami Ebikore+ region Jepang, DISC_ID ULJS-00339.**
 > - ⚠️ **Versi/region lain nggak didukung, patcher akan menolaknya.**
 > - 🕹️ PSP CFW atau emulator PPSSPP.
-> - 💾 Backup save data dulu sebelum pasang.
+> - 💾 Backup save data dulu sebelum pasang (jika ada).
 > - 🎮 Copy game sendiri, isinya patch saja.
 
 ## Yang sudah Bahasa Indonesia
@@ -92,9 +92,9 @@ Amagami-Ebikore-Plus-Bahasa-Indonesia-PSP-v1.0.zip
 
 ## Cara pasang
 
-1. Backup save data dulu sebelum pasang.
-2. Siapkan ruang kosong sekitar 3 GB.
-3. Download zip-nya, lalu extract. Zip-nya sendiri nggak masuk memory stick dan nggak masuk folder emulator.
+1. Download zip mod-nya, lalu extract di mana aja (boleh di folder Download, Desktop, atau folder lain). Zip-nya sendiri nggak masuk memory stick dan nggak masuk folder emulator.
+2. Backup save data dulu sebelum pasang (jika ada).
+3. Siapkan ruang kosong sekitar 3 GB.
 4. Di dalam zip ada dua cara patch, pilih salah satu saja.
 5. Cara 1, paling gampang: buka file patcher .html hasil extract di browser, termasuk Chrome di HP.
 6. Pilih ISO Amagami Ebikore+ region Jepang ULJS-00339 milikmu, yang belum pernah dipatch.
