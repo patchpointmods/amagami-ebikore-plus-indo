@@ -83,13 +83,6 @@ Catatan terjemahan:
 - Teks debug dan log internal.
 - Jarak huruf teks berjalan di atas peta mengikuti bawaan game.
 
-## Download yang mana?
-
-- Satu paket untuk konsol asli dan emulator. PSP CFW dan PPSSPP pakai paket yang sama, download:
-
-```
-Amagami-Ebikore-Plus-Bahasa-Indonesia-PSP-v1.0.zip
-```
 
 ## Cara pasang
 
