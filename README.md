@@ -52,7 +52,7 @@ Screenshot:
 >
 > - 📌 **Wajib pakai Amagami Ebikore+ region Jepang, DISC_ID ULJS-00339.**
 > - ⚠️ **Versi/region lain nggak didukung, patcher akan menolaknya.**
-> - 🕹️ PSP CFW atau emulator PPSSPP.
+> - 🕹️ PSP HEN atau emulator PPSSPP.
 > - 💾 Backup save data dulu sebelum pasang (jika ada).
 > - 🎮 Copy game sendiri, isinya patch saja.
 
